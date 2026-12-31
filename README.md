@@ -4,6 +4,8 @@ Agent-agnostic skill and CLI helpers for getting real GPU work out of Google Col
 
 Strictly **single-account and ToS-compliant**. Tested against `google-colab-cli 0.8.1+` on Linux, macOS, and WSL2.
 
+> **Looking for exact CLI flags, env vars, error codes, and copy-paste agent snippets?** Start with **[AGENT_NOTES.md](AGENT_NOTES.md)**. For agent-loadable instructions, see **[SKILL.md](SKILL.md)**.
+
 ## What this solves
 
 - **Smart GPU picking:** Live `colab usage` checks and observed Dec 2026 rates (`L4 24 GB ~2.7–2.8`, `A100 40 GB ~9.59`, `G4 96 GB RTX PRO 6000 ~12.35`, `A100 80 GB ~13.10` CU/hr — rates fluctuate; L4 includes NVENC while A100 does not).
